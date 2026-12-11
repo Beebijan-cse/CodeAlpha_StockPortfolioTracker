@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "codealpha-stockportfoliotracker",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./public"
+  }
+}
